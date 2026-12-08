@@ -53,13 +53,13 @@
 }
 /* 个人信息卡片背景图 */
 [data-theme="light"] #aside-content > .card-widget.card-info {
-  background-image: url(/img/sys_img/avatar_bg.png);
+  background-image: url(/img/sys_img/avatar_bg.webp);
   background-repeat: no-repeat;
   background-attachment: inherit;
   background-size: 100%;
 }
 [data-theme="dark"] #aside-content > .card-widget.card-info {
-  background-image: url(https://sourcebucket.s3.ladydaily.com/img/aurora.webp);
+  background-image: url(/img/sys_img/background_night.jpg);
   background-repeat: no-repeat;
   background-attachment: inherit;
   background-size: 100%;
